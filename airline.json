@@ -159,6 +159,13 @@
             "name": "Sukhoi Su-35 Flanker",
             "liveries": [
                 {
+                    "name": "Blank Black",
+                    "texture": [
+                        "https://raw.githubusercontent.com/sckntird/liveries/refs/heads/main/liveries/blankblack.png"
+                    ],
+                    "credits": "SQ981"
+                },
+                {
                     "name": "Sol 1 \"Archange\"",
                     "texture": [
                         "https://raw.githubusercontent.com/sckntird/liveries/refs/heads/main/liveries/Su35-Sol1.png"
