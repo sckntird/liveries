@@ -166,6 +166,13 @@
                     "credits": "SQ981"
                 },
                 {
+                    "name": "Lux Lunae",
+                    "texture": [
+                        "https://raw.githubusercontent.com/sckntird/liveries/refs/heads/main/liveries/luxlunae.png"
+                    ],
+                    "credits": "SQ981"
+                },
+                {
                     "name": "Sol 1 \"Archange\"",
                     "texture": [
                         "https://raw.githubusercontent.com/sckntird/liveries/refs/heads/main/liveries/Su35-Sol1.png"
